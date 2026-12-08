@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <!-- 背景 -->
+  <rect width="800" height="450" fill="#f0f9ff"/>
+  
+  <!-- 标题 -->
+  <text x="400" y="30" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#2F4F4F">黄浦江上游测站分布图</text>
+  
+  <!-- 河流主干 -->
+  <path d="M100 400 Q200 380 300 390 T500 380 T700 370" stroke="#4A90E2" stroke-width="40" fill="none" stroke-linecap="round"/>
+  
+  <!-- 支流1 - 太浦河 -->
+  <path d="M300 390 Q250 300 200 200" stroke="#5BA3E8" stroke-width="25" fill="none" stroke-linecap="round"/>
+  <text x="180" y="180" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#2F4F4F">太浦河</text>
+  
+  <!-- 支流2 - 拦路港 -->
+  <path d="M400 385 Q450 300 500 200" stroke="#5BA3E8" stroke-width="25" fill="none" stroke-linecap="round"/>
+  <text x="520" y="180" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#2F4F4F">拦路港</text>
+  
+  <!-- 支流3 - 泖河 -->
+  <path d="M500 380 Q580 320 650 250" stroke="#5BA3E8" stroke-width="20" fill="none" stroke-linecap="round"/>
+  <text x="670" y="230" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#2F4F4F">泖河</text>
+  
+  <!-- 松浦大桥站位置 -->
+  <circle cx="700" cy="370" r="15" fill="#FF6B6B" stroke="#fff" stroke-width="3"/>
+  <text x="700" y="410" font-family="Microsoft YaHei, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#2F4F4F">松浦大桥站</text>
+  
+  <!-- 上游测站 -->
+  <circle cx="200" cy="200" r="10" fill="#32CD32" stroke="#fff" stroke-width="2"/>
+  <text x="200" y="170" font-family="Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#2F4F4F">太浦河站</text>
+  
+  <circle cx="500" cy="200" r="10" fill="#32CD32" stroke="#fff" stroke-width="2"/>
+  <text x="500" y="170" font-family="Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#2F4F4F">拦路港站</text>
+  
+  <circle cx="650" cy="250" r="10" fill="#32CD32" stroke="#fff" stroke-width="2"/>
+  <text x="650" y="280" font-family="Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" fill="#2F4F4F">泖河站</text>
+  
+  <!-- 图例 -->
+  <rect x="50" y="50" width="150" height="100" fill="white" stroke="#ccc" stroke-width="1" rx="5" opacity="0.9"/>
+  <text x="70" y="75" font-family="Microsoft YaHei, sans-serif" font-size="14" font-weight="bold" fill="#2F4F4F">图例</text>
+  <circle cx="70" cy="95" r="8" fill="#FF6B6B"/>
+  <text x="90" y="100" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#2F4F4F">控制站</text>
+  <circle cx="70" cy="120" r="6" fill="#32CD32"/>
+  <text x="90" y="125" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#2F4F4F">上游站</text>
+  <line x1="70" y1="140" x2="90" y2="140" stroke="#4A90E2" stroke-width="4"/>
+  <text x="100" y="145" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#2F4F4F">河流</text>
+</svg>

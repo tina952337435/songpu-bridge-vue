@@ -1,0 +1,22 @@
+{
+  "stationName": "松浦大桥水文站",
+  "realtime": {
+    "baseUrl": "http://<接口地址>/api",
+    "items": [
+      "水位",
+      "流量",
+      "水质",
+      "蒸发",
+      "雨量"
+    ]
+  },
+  "modules": {
+    "home": true,
+    "stationInfo": true,
+    "realtime": true,
+    "waterFeatures": true,
+    "upstream": true,
+    "management": true,
+    "culture": true
+  }
+}

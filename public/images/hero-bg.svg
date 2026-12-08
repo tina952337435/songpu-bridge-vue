@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <!-- 天空背景 -->
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#B0E0E6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E0F6FF;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="waterGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4A90E2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2E5C8A;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 天空 -->
+  <rect width="1920" height="600" fill="url(#skyGradient)"/>
+  
+  <!-- 云朵 -->
+  <ellipse cx="200" cy="150" rx="80" ry="40" fill="white" opacity="0.8"/>
+  <ellipse cx="280" cy="170" rx="60" ry="35" fill="white" opacity="0.8"/>
+  <ellipse cx="1500" cy="120" rx="100" ry="45" fill="white" opacity="0.8"/>
+  <ellipse cx="1600" cy="140" rx="70" ry="40" fill="white" opacity="0.8"/>
+  
+  <!-- 远处的城市轮廓 -->
+  <polygon points="0,600 100,550 200,580 300,520 400,560 500,540 600,570 700,530 800,560 900,550 1000,580 1100,540 1200,560 1300,530 1400,570 1500,550 1600,580 1700,540 1800,560 1920,550 1920,600" fill="#708090"/>
+  
+  <!-- 黄浦江水面 -->
+  <rect y="600" width="1920" height="480" fill="url(#waterGradient)"/>
+  
+  <!-- 水面波纹 -->
+  <path d="M0 650 Q100 640 200 650 T400 650 T600 650 T800 650 T1000 650 T1200 650 T1400 650 T1600 650 T1800 650 T2000 650" stroke="#5BA3E8" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M0 700 Q100 690 200 700 T400 700 T600 700 T800 700 T1000 700 T1200 700 T1400 700 T1600 700 T1800 700 T2000 700" stroke="#5BA3E8" stroke-width="2" fill="none" opacity="0.5"/>
+  <path d="M0 750 Q100 740 200 750 T400 750 T600 750 T800 750 T1000 750 T1200 750 T1400 750 T1600 750 T1800 750 T2000 750" stroke="#5BA3E8" stroke-width="2" fill="none" opacity="0.4"/>
+  
+  <!-- 松浦大桥主体 -->
+  <!-- 桥墩 -->
+  <rect x="400" y="500" width="60" height="150" fill="#696969"/>
+  <rect x="800" y="480" width="60" height="170" fill="#696969"/>
+  <rect x="1200" y="500" width="60" height="150" fill="#696969"/>
+  <rect x="1600" y="520" width="60" height="130" fill="#696969"/>
+  
+  <!-- 桥拱 -->
+  <path d="M300 500 Q600 350 900 480" stroke="#4682B4" stroke-width="20" fill="none"/>
+  <path d="M900 480 Q1200 350 1500 500" stroke="#4682B4" stroke-width="20" fill="none"/>
+  
+  <!-- 桥面 -->
+  <rect x="200" y="480" width="1520" height="40" fill="#708090"/>
+  <rect x="200" y="480" width="1520" height="10" fill="#A9A9A9"/>
+  
+  <!-- 拉索 -->
+  <line x1="600" y1="350" x2="500" y2="480" stroke="#C0C0C0" stroke-width="3"/>
+  <line x1="600" y1="350" x2="600" y2="480" stroke="#C0C0C0" stroke-width="3"/>
+  <line x1="600" y1="350" x2="700" y2="480" stroke="#C0C0C0" stroke-width="3"/>
+  <line x1="1200" y1="350" x2="1100" y2="480" stroke="#C0C0C0" stroke-width="3"/>
+  <line x1="1200" y1="350" x2="1200" y2="480" stroke="#C0C0C0" stroke-width="3"/>
+  <line x1="1200" y1="350" x2="1300" y2="480" stroke="#C0C0C0" stroke-width="3"/>
+  
+  <!-- 河岸 -->
+  <polygon points="0,600 300,580 500,590 0,650" fill="#8FBC8F"/>
+  <polygon points="1920,600 1600,580 1400,590 1920,650" fill="#8FBC8F"/>
+  
+  <!-- 树木 -->
+  <circle cx="100" cy="560" r="30" fill="#228B22"/>
+  <circle cx="150" cy="570" r="25" fill="#32CD32"/>
+  <circle cx="1800" cy="560" r="35" fill="#228B22"/>
+  <circle cx="1850" cy="570" r="28" fill="#32CD32"/>
+  
+  <!-- 文字标注 -->
+  
+</svg>

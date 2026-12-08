@@ -1,0 +1,2338 @@
+{
+  "station": {
+    "name": "松浦大桥水文站",
+    "shortName": "松浦大桥",
+    "code": "63401120",
+    "category": "水文站",
+    "establishedYear": "1989年",
+    "basin": "太湖流域",
+    "waterSystem": "黄浦江水系",
+    "river": "黄浦江",
+    "address": "上海市松江区叶榭镇团结村490号",
+    "postcode": "201609",
+    "longitude": "121°18′23.1″E",
+    "latitude": "30°58′10.5″N",
+    "managementUnit": "上海市水文总站",
+    "monitoringItems": [
+      "水位",
+      "流量",
+      "降水量",
+      "蒸发量",
+      "水温",
+      "地下水",
+      "墒情",
+      "水质"
+    ],
+    "datum": "吴淞基面（2021高程）",
+    "buildingArea": "777m²",
+    "designUnit": "上海市水利工程设计院",
+    "constructionUnit": "上海水利工程公司",
+    "stationClasses": [
+      "基本站",
+      "潮流站",
+      "中央报汛站",
+      "国家重要水文站",
+      "地表水国家重点水质站"
+    ],
+    "intro": "松浦大桥水文站是太湖流域黄浦江干流上游重要控制站，位于上海市松江区境内黄浦江干流，为长期监测黄浦江上游来水、解决米市渡站（上游7.2km）无法测流的问题，由上海市水文总站于1989年设立，1990年1月起正式观测。作为太湖流域黄浦江干流控制断面进行长期潮流量监测，为太湖流域防洪调度和水资源评价提供依据。",
+    "riverSection": "测验河段基本顺直，河槽为单式河槽，两岸为直立式钢筋混凝土护岸。河床土质为粘土，土质较硬，断面稳定，河道两岸低水位时有浅滩无水草。上游左岸约70m处有一村河汇入，上游两岸约600m处有北泖泾和南泖泾汇入，并建有水闸。下游约260m处有桥梁（水中四孔三墩），下游右岸约500m处有叶榭塘汇入，建有水闸。",
+    "history": [
+      {
+        "date": "1989.1",
+        "event": "设立",
+        "name": "黄浦江大桥"
+      },
+      {
+        "date": "1995.1",
+        "event": "改名",
+        "name": "松浦大桥"
+      }
+    ]
+  },
+  "devices": [
+    {
+      "item": "水位",
+      "device": "水位1",
+      "name": "全量机械码水位计",
+      "model": "WFH-2A",
+      "precision": "0.01m",
+      "range": "未定"
+    },
+    {
+      "item": "水位",
+      "device": "水位2",
+      "name": "雷达水位计",
+      "model": "PWRD92H",
+      "precision": "0.002m",
+      "range": "未定"
+    },
+    {
+      "item": "降水",
+      "device": "主用（雨量1）",
+      "name": "翻斗式雨量计",
+      "model": "JDZ05-1",
+      "precision": "0.5mm",
+      "range": "/"
+    },
+    {
+      "item": "降水",
+      "device": "备用（雨量2）",
+      "name": "翻斗式雨量计",
+      "model": "JDZ05-1",
+      "precision": "0.5mm",
+      "range": "/"
+    },
+    {
+      "item": "降水",
+      "device": "人工雨量",
+      "name": "雨量器",
+      "model": "JQH-1",
+      "precision": "0.01mm",
+      "range": "/"
+    },
+    {
+      "item": "流量",
+      "device": "",
+      "name": "声学多普勒流速 剖面仪（HADCP）",
+      "model": "300K",
+      "precision": "0.001m/s",
+      "range": "-5～5m/s"
+    },
+    {
+      "item": "水温",
+      "device": "人工",
+      "name": "表层水温表",
+      "model": "SWLI-1",
+      "precision": "0.1℃",
+      "range": "-6.4～41℃"
+    },
+    {
+      "item": "水温",
+      "device": "自动",
+      "name": "投入式温度变送器",
+      "model": "MTMW-ZP(-10～70℃)30R8",
+      "precision": "0.1℃",
+      "range": "-10～70℃"
+    },
+    {
+      "item": "蒸发",
+      "device": "人工",
+      "name": "陆上水面蒸发器",
+      "model": "E601B",
+      "precision": "0.1mm",
+      "range": "/"
+    },
+    {
+      "item": "蒸发",
+      "device": "自动",
+      "name": "自动蒸发采集器",
+      "model": "CJH_E1",
+      "precision": "0.01mm",
+      "range": "/"
+    }
+  ],
+  "historical": {
+    "summary": [
+      {
+        "type": "潮位",
+        "item": "最高潮位（m）",
+        "value": 4.92,
+        "date": null,
+        "note": "烟花台风"
+      },
+      {
+        "type": "潮位",
+        "item": "第二高潮位（m）",
+        "value": 4.76,
+        "date": null,
+        "note": "梅花台风"
+      },
+      {
+        "type": "潮位",
+        "item": "第三高潮位（m）",
+        "value": 4.75,
+        "date": null,
+        "note": "菲特台风"
+      },
+      {
+        "type": "潮位",
+        "item": "最低潮位（m）",
+        "value": 1.04,
+        "date": null,
+        "note": null
+      },
+      {
+        "type": "降水",
+        "item": "多年平均降水量（mm）",
+        "value": 1264.9,
+        "date": "—",
+        "note": null
+      },
+      {
+        "type": "降水",
+        "item": "最大年降水量（mm）",
+        "value": 1860.1,
+        "date": "1999",
+        "note": null
+      },
+      {
+        "type": "降水",
+        "item": "最小年降水量（mm）",
+        "value": 675,
+        "date": "2003",
+        "note": null
+      },
+      {
+        "type": "降水",
+        "item": "最大日降水量（mm）",
+        "value": 177.4,
+        "date": null,
+        "note": null
+      },
+      {
+        "type": "降水",
+        "item": "第二大日降水量（mm）",
+        "value": 170.5,
+        "date": null,
+        "note": "菲特台风"
+      },
+      {
+        "type": "降水",
+        "item": "第三大日降水量（mm）",
+        "value": 169.5,
+        "date": null,
+        "note": "麦莎台风"
+      },
+      {
+        "type": "降水",
+        "item": "最大1小时降水量（mm）",
+        "value": 95.5,
+        "date": null,
+        "note": null
+      },
+      {
+        "type": "降水",
+        "item": "第二大1小时降水量（mm）",
+        "value": 75.9,
+        "date": null,
+        "note": null
+      },
+      {
+        "type": "降水",
+        "item": "第三大1小时降水量（mm）",
+        "value": 65,
+        "date": null,
+        "note": null
+      },
+      {
+        "type": "降水",
+        "item": "最大60min降水量（mm）",
+        "value": 103.5,
+        "date": null,
+        "note": "2006~2025"
+      },
+      {
+        "type": "降水",
+        "item": "第二大60min降水量（mm）",
+        "value": 95.5,
+        "date": null,
+        "note": "2006~2025"
+      },
+      {
+        "type": "降水",
+        "item": "第三大60min降水量（mm）",
+        "value": 53,
+        "date": "2025-9-30",
+        "note": "2006~2025"
+      },
+      {
+        "type": "降水",
+        "item": "最大10分钟降水量（mm）",
+        "value": 38,
+        "date": null,
+        "note": "2006~2025"
+      },
+      {
+        "type": "蒸发",
+        "item": "多年平均蒸发量（mm）",
+        "value": 852.5,
+        "date": "—",
+        "note": null
+      },
+      {
+        "type": "蒸发",
+        "item": "最大年蒸发量（mm）",
+        "value": 975.5,
+        "date": "2025",
+        "note": null
+      },
+      {
+        "type": "蒸发",
+        "item": "最小年蒸发量（mm）",
+        "value": 782.5,
+        "date": "2023",
+        "note": null
+      },
+      {
+        "type": "蒸发",
+        "item": "最大日蒸发量（mm）",
+        "value": 7.7,
+        "date": null,
+        "note": null
+      },
+      {
+        "type": "流量",
+        "item": "多年平均流量（m3/s）",
+        "value": 600,
+        "date": "—",
+        "note": null
+      },
+      {
+        "type": "流量",
+        "item": "涨潮最大流量（m3/s）",
+        "value": 4240,
+        "date": "2023-8-3",
+        "note": null
+      },
+      {
+        "type": "流量",
+        "item": "落潮最大流量（m3/s）",
+        "value": 3590,
+        "date": null,
+        "note": "菲特台风"
+      },
+      {
+        "type": "流量",
+        "item": "涨潮最大断面流速（m/s）",
+        "value": 0.9,
+        "date": null,
+        "note": null
+      },
+      {
+        "type": "流量",
+        "item": "落潮最大断面流速（m/s）",
+        "value": 0.89,
+        "date": null,
+        "note": "菲特台风"
+      }
+    ],
+    "waterLevel": [
+      {
+        "year": 1990,
+        "avgHigh": 2.84,
+        "avgLow": 1.71,
+        "max": 3.76,
+        "maxTime": null,
+        "min": 1.08,
+        "minTime": "1990/12/28 6:40"
+      },
+      {
+        "year": 1991,
+        "avgHigh": 2.92,
+        "avgLow": 1.78,
+        "max": 3.89,
+        "maxTime": "1991/8/11 3:40",
+        "min": 1.08,
+        "minTime": "1991/12/30 5:30"
+      },
+      {
+        "year": 1992,
+        "avgHigh": 2.84,
+        "avgLow": 1.64,
+        "max": 3.98,
+        "maxTime": "1992/8/31 4:35",
+        "min": 1.09,
+        "minTime": "1992/12/25 11:50"
+      },
+      {
+        "year": 1993,
+        "avgHigh": 2.94,
+        "avgLow": 1.75,
+        "max": 4.05,
+        "maxTime": "1993/8/20 3:35",
+        "min": 1.06,
+        "minTime": "1993/2/6 10:40"
+      },
+      {
+        "year": 1994,
+        "avgHigh": 2.87,
+        "avgLow": 1.63,
+        "max": 3.9,
+        "maxTime": "1994/8/22 3:10",
+        "min": 1.22,
+        "minTime": "1994/8/7 11:20"
+      },
+      {
+        "year": 1995,
+        "avgHigh": 2.93,
+        "avgLow": 1.64,
+        "max": 3.78,
+        "maxTime": null,
+        "min": 1.1,
+        "minTime": "1995/11/25 12:55"
+      },
+      {
+        "year": 1996,
+        "avgHigh": 2.97,
+        "avgLow": 1.66,
+        "max": 4.11,
+        "maxTime": null,
+        "min": 1.04,
+        "minTime": "1996/1/5 10:50"
+      },
+      {
+        "year": 1997,
+        "avgHigh": 2.94,
+        "avgLow": 1.61,
+        "max": 4.4,
+        "maxTime": "1997/8/19 2:30",
+        "min": 1.14,
+        "minTime": null
+      },
+      {
+        "year": 1998,
+        "avgHigh": 3.11,
+        "avgLow": 1.82,
+        "max": 4.02,
+        "maxTime": "1998/7/26 4:15",
+        "min": 1.19,
+        "minTime": "1998/12/16 9:10"
+      },
+      {
+        "year": 1999,
+        "avgHigh": 3.14,
+        "avgLow": 1.84,
+        "max": 4.2,
+        "maxTime": null,
+        "min": 1.06,
+        "minTime": "1999/3/1 10:50"
+      },
+      {
+        "year": 2000,
+        "avgHigh": 3.04,
+        "avgLow": 1.75,
+        "max": 4.42,
+        "maxTime": "2000/8/31 3:20",
+        "min": 1.33,
+        "minTime": "2000/3/30 19:30"
+      },
+      {
+        "year": 2001,
+        "avgHigh": 3.05,
+        "avgLow": 1.78,
+        "max": 4.1,
+        "maxTime": "2001/6/24 3:50",
+        "min": 1.27,
+        "minTime": "2001/12/31 11:35"
+      },
+      {
+        "year": 2002,
+        "avgHigh": 3.11,
+        "avgLow": 1.83,
+        "max": 4.31,
+        "maxTime": null,
+        "min": 1.21,
+        "minTime": "2002/1/10 7:57"
+      },
+      {
+        "year": 2003,
+        "avgHigh": 3.12,
+        "avgLow": 1.77,
+        "max": 3.91,
+        "maxTime": "2003/9/12 3:35",
+        "min": 1.27,
+        "minTime": "2003/12/21 8:50"
+      },
+      {
+        "year": 2004,
+        "avgHigh": 2.96,
+        "avgLow": 1.6,
+        "max": 4.06,
+        "maxTime": "2004/8/30 2:25",
+        "min": 1.14,
+        "minTime": "2004/2/8 12:32"
+      },
+      {
+        "year": 2005,
+        "avgHigh": 2.94,
+        "avgLow": 1.65,
+        "max": 4.46,
+        "maxTime": null,
+        "min": 1.09,
+        "minTime": "2005/12/23 3:30"
+      },
+      {
+        "year": 2006,
+        "avgHigh": 2.93,
+        "avgLow": 1.68,
+        "max": 3.78,
+        "maxTime": "2006/8/11 3:50",
+        "min": 1.22,
+        "minTime": "2006/3/30 0:07"
+      },
+      {
+        "year": 2007,
+        "avgHigh": 2.98,
+        "avgLow": 1.73,
+        "max": 4.29,
+        "maxTime": "2007/10/9 1:07",
+        "min": 1.25,
+        "minTime": "2007/2/3 12:10"
+      },
+      {
+        "year": 2008,
+        "avgHigh": 2.99,
+        "avgLow": 1.8,
+        "max": 3.83,
+        "maxTime": "2008/9/30 3:00",
+        "min": 1.37,
+        "minTime": "2008/1/9 11:27"
+      },
+      {
+        "year": 2009,
+        "avgHigh": 3,
+        "avgLow": 1.84,
+        "max": 4.19,
+        "maxTime": "2009/8/10 4:32",
+        "min": 1.22,
+        "minTime": "2009/1/25 10:42"
+      },
+      {
+        "year": 2010,
+        "avgHigh": 3.08,
+        "avgLow": 1.96,
+        "max": 3.95,
+        "maxTime": "2010/7/15 4:52",
+        "min": 1.34,
+        "minTime": "2010/1/27 7:15"
+      },
+      {
+        "year": 2011,
+        "avgHigh": 3,
+        "avgLow": 1.83,
+        "max": 4.19,
+        "maxTime": "2011/6/19 4:25",
+        "min": 1.34,
+        "minTime": "2011/5/18 23:37"
+      },
+      {
+        "year": 2012,
+        "avgHigh": 3.11,
+        "avgLow": 1.98,
+        "max": 4.13,
+        "maxTime": "2012/8/8 17:55",
+        "min": 1.53,
+        "minTime": null
+      },
+      {
+        "year": 2013,
+        "avgHigh": 3.04,
+        "avgLow": 1.91,
+        "max": 4.75,
+        "maxTime": "2013/10/8 15:55",
+        "min": 1.43,
+        "minTime": "2013/11/29 7:50"
+      },
+      {
+        "year": 2014,
+        "avgHigh": 3.1,
+        "avgLow": 1.97,
+        "max": 4.18,
+        "maxTime": "2014/7/16 5:05",
+        "min": 1.48,
+        "minTime": "2014/1/30 10:27"
+      },
+      {
+        "year": 2015,
+        "avgHigh": 3.16,
+        "avgLow": 2.05,
+        "max": 4.32,
+        "maxTime": "2015/9/30 3:35",
+        "min": 1.54,
+        "minTime": "2015/2/20 0:12"
+      },
+      {
+        "year": 2016,
+        "avgHigh": 3.25,
+        "avgLow": 2.17,
+        "max": 4.39,
+        "maxTime": "2016/9/18 3:12",
+        "min": 1.7,
+        "minTime": null
+      },
+      {
+        "year": 2017,
+        "avgHigh": 3.12,
+        "avgLow": 2.02,
+        "max": 3.98,
+        "maxTime": "2017/10/17 0:27",
+        "min": 1.56,
+        "minTime": "2017/12/31 9:15"
+      },
+      {
+        "year": 2018,
+        "avgHigh": 3.09,
+        "avgLow": 1.99,
+        "max": 4.28,
+        "maxTime": "2018/8/13 3:27",
+        "min": 1.48,
+        "minTime": "2018/2/14 10:05"
+      },
+      {
+        "year": 2019,
+        "avgHigh": 3.1,
+        "avgLow": 2.04,
+        "max": 4.34,
+        "maxTime": "2019/10/2 4:10",
+        "min": 1.54,
+        "minTime": "2019/12/13 11:30"
+      },
+      {
+        "year": 2020,
+        "avgHigh": 3.14,
+        "avgLow": 2.08,
+        "max": 4.29,
+        "maxTime": "2020/9/18 2:40",
+        "min": 1.54,
+        "minTime": "2020/12/31 11:45"
+      },
+      {
+        "year": 2021,
+        "avgHigh": 3.12,
+        "avgLow": 2,
+        "max": 4.92,
+        "maxTime": "2021/7/26 3:10",
+        "min": 1.45,
+        "minTime": "2021/1/13 10:50"
+      },
+      {
+        "year": 2022,
+        "avgHigh": 3.07,
+        "avgLow": 1.95,
+        "max": 4.76,
+        "maxTime": "2022/9/15 4:15",
+        "min": 1.46,
+        "minTime": "2022/12/19 6:45"
+      },
+      {
+        "year": 2023,
+        "avgHigh": 3.05,
+        "avgLow": 1.91,
+        "max": 4.16,
+        "maxTime": "2023/9/1 3:15",
+        "min": 2.02,
+        "minTime": "2023/3/1 23:30"
+      },
+      {
+        "year": 2024,
+        "avgHigh": 3.12,
+        "avgLow": 2.02,
+        "max": 4.55,
+        "maxTime": "2024/11/1 14:20",
+        "min": 1.47,
+        "minTime": "2024/11/29 9:40"
+      },
+      {
+        "year": 2025,
+        "avgHigh": 3.07,
+        "avgLow": 1.91,
+        "max": 4.47,
+        "maxTime": "2025/7/30 17:15",
+        "min": 1.42,
+        "minTime": "2025/2/14 12:15"
+      }
+    ],
+    "precipitation": [
+      {
+        "year": 1990,
+        "annual": 1374.8,
+        "max1h": 30.5,
+        "max24h": 136.2,
+        "maxDaily": 113.9
+      },
+      {
+        "year": 1991,
+        "annual": 1488.3,
+        "max1h": 60.4,
+        "max24h": 177.7,
+        "maxDaily": 177.4
+      },
+      {
+        "year": 1992,
+        "annual": 972.1,
+        "max1h": 33.6,
+        "max24h": 67.4,
+        "maxDaily": 67.3
+      },
+      {
+        "year": 1993,
+        "annual": 1633.4,
+        "max1h": 75.9,
+        "max24h": 101,
+        "maxDaily": 100.4
+      },
+      {
+        "year": 1994,
+        "annual": 958.5,
+        "max1h": 45,
+        "max24h": 66.6,
+        "maxDaily": 66.6
+      },
+      {
+        "year": 1995,
+        "annual": 1183.4,
+        "max1h": 38.8,
+        "max24h": 127.9,
+        "maxDaily": 99.1
+      },
+      {
+        "year": 1996,
+        "annual": 1073.2,
+        "max1h": 22.7,
+        "max24h": 85.7,
+        "maxDaily": 78.1
+      },
+      {
+        "year": 1997,
+        "annual": 1035.3,
+        "max1h": 18.8,
+        "max24h": 134.2,
+        "maxDaily": 129.3
+      },
+      {
+        "year": 1998,
+        "annual": 1200.2,
+        "max1h": 42.6,
+        "max24h": 79.3,
+        "maxDaily": 79.3
+      },
+      {
+        "year": 1999,
+        "annual": 1860.1,
+        "max1h": 50.7,
+        "max24h": 104.3,
+        "maxDaily": 104.3
+      },
+      {
+        "year": 2000,
+        "annual": 1066.5,
+        "max1h": 19,
+        "max24h": 51,
+        "maxDaily": 50.5
+      },
+      {
+        "year": 2001,
+        "annual": 1145.7,
+        "max1h": 25.5,
+        "max24h": 85.5,
+        "maxDaily": 85
+      },
+      {
+        "year": 2002,
+        "annual": 1395.5,
+        "max1h": 30,
+        "max24h": 75.5,
+        "maxDaily": 74.5
+      },
+      {
+        "year": 2003,
+        "annual": 675,
+        "max1h": 56,
+        "max24h": 76,
+        "maxDaily": 76
+      },
+      {
+        "year": 2004,
+        "annual": 967,
+        "max1h": 29,
+        "max24h": 51,
+        "maxDaily": 46.5
+      },
+      {
+        "year": 2005,
+        "annual": 1061,
+        "max1h": 61,
+        "max24h": 174.5,
+        "maxDaily": 169.5
+      },
+      {
+        "year": 2006,
+        "annual": 990.5,
+        "max1h": 20.5,
+        "max24h": 59,
+        "maxDaily": 56
+      },
+      {
+        "year": 2007,
+        "annual": 1188.5,
+        "max1h": 38,
+        "max24h": 111.5,
+        "maxDaily": 111.5
+      },
+      {
+        "year": 2008,
+        "annual": 1347,
+        "max1h": 33,
+        "max24h": 86,
+        "maxDaily": 83
+      },
+      {
+        "year": 2009,
+        "annual": 1413.5,
+        "max1h": 95.5,
+        "max24h": 151.5,
+        "maxDaily": 149.5
+      },
+      {
+        "year": 2010,
+        "annual": 1333,
+        "max1h": 30,
+        "max24h": 119.5,
+        "maxDaily": 112.5
+      },
+      {
+        "year": 2011,
+        "annual": 829,
+        "max1h": 24.5,
+        "max24h": 99.5,
+        "maxDaily": 69
+      },
+      {
+        "year": 2012,
+        "annual": 1531.5,
+        "max1h": 36,
+        "max24h": 163.5,
+        "maxDaily": 139
+      },
+      {
+        "year": 2013,
+        "annual": 1003.5,
+        "max1h": 24.5,
+        "max24h": 187,
+        "maxDaily": 170.5
+      },
+      {
+        "year": 2014,
+        "annual": 1467,
+        "max1h": 65,
+        "max24h": 136.5,
+        "maxDaily": 136.5
+      },
+      {
+        "year": 2015,
+        "annual": 1625,
+        "max1h": 25,
+        "max24h": 96,
+        "maxDaily": 91
+      },
+      {
+        "year": 2016,
+        "annual": 1527.5,
+        "max1h": 46,
+        "max24h": 118.5,
+        "maxDaily": 101.5
+      },
+      {
+        "year": 2017,
+        "annual": 1264.5,
+        "max1h": 47,
+        "max24h": 76,
+        "maxDaily": 65.5
+      },
+      {
+        "year": 2018,
+        "annual": 1286,
+        "max1h": 32,
+        "max24h": 92.5,
+        "maxDaily": 88
+      },
+      {
+        "year": 2019,
+        "annual": 1541,
+        "max1h": 33.5,
+        "max24h": 141.5,
+        "maxDaily": 103
+      },
+      {
+        "year": 2020,
+        "annual": 1670.5,
+        "max1h": 30.5,
+        "max24h": 177.5,
+        "maxDaily": 152.5
+      },
+      {
+        "year": 2021,
+        "annual": 1544,
+        "max1h": 37.5,
+        "max24h": 152,
+        "maxDaily": 135
+      },
+      {
+        "year": 2022,
+        "annual": 1111.5,
+        "max1h": 34,
+        "max24h": 113.5,
+        "maxDaily": 113.5
+      },
+      {
+        "year": 2023,
+        "annual": 1183.5,
+        "max1h": 32,
+        "max24h": 146,
+        "maxDaily": 109
+      },
+      {
+        "year": 2024,
+        "annual": 1479,
+        "max1h": 39.5,
+        "max24h": 158.5,
+        "maxDaily": 125
+      },
+      {
+        "year": 2025,
+        "annual": 1110,
+        "max1h": 51,
+        "max24h": 124,
+        "maxDaily": 91
+      }
+    ],
+    "flow": [
+      {
+        "year": 2007,
+        "avgFlow": 506,
+        "runoff": 159,
+        "maxFlood": 3723,
+        "maxFloodDate": "8/30",
+        "maxEbb": 3156,
+        "maxEbbDate": "10/9",
+        "floodRepVel": -1.06,
+        "floodSecVel": -0.85,
+        "floodSecVelDate": "8/30 2:45",
+        "ebbRepVel": 0.86,
+        "ebbSecVel": 0.81,
+        "ebbSecVelDate": "10/9 9:50"
+      },
+      {
+        "year": 2008,
+        "avgFlow": 595,
+        "runoff": 188,
+        "maxFlood": 3192,
+        "maxFloodDate": "8/4",
+        "maxEbb": 2954,
+        "maxEbbDate": "6/24",
+        "floodRepVel": -0.84,
+        "floodSecVel": -0.73,
+        "floodSecVelDate": "6/6 3:50",
+        "ebbRepVel": 0.77,
+        "ebbSecVel": 0.76,
+        "ebbSecVelDate": "6/24 13:55"
+      },
+      {
+        "year": 2009,
+        "avgFlow": 519,
+        "runoff": 164,
+        "maxFlood": 3182,
+        "maxFloodDate": "6/24",
+        "maxEbb": 2895,
+        "maxEbbDate": "8/22",
+        "floodRepVel": -0.86,
+        "floodSecVel": -0.74,
+        "floodSecVelDate": "7/22 1:50",
+        "ebbRepVel": 0.78,
+        "ebbSecVel": 0.77,
+        "ebbSecVelDate": "8/22 12:28"
+      },
+      {
+        "year": 2010,
+        "avgFlow": 514,
+        "runoff": 162,
+        "maxFlood": 3170,
+        "maxFloodDate": "8/11",
+        "maxEbb": 2776,
+        "maxEbbDate": "3/4",
+        "floodRepVel": -0.83,
+        "floodSecVel": -0.72,
+        "floodSecVelDate": "8/11 2:08",
+        "ebbRepVel": 0.75,
+        "ebbSecVel": 0.74,
+        "ebbSecVelDate": "3/5 1:16"
+      },
+      {
+        "year": 2011,
+        "avgFlow": 521,
+        "runoff": 164,
+        "maxFlood": 3440,
+        "maxFloodDate": "9/29",
+        "maxEbb": 3100,
+        "maxEbbDate": "6/19",
+        "floodRepVel": -0.79,
+        "floodSecVel": -0.79,
+        "floodSecVelDate": "9/29 15:05",
+        "ebbRepVel": 0.74,
+        "ebbSecVel": 0.78,
+        "ebbSecVelDate": "6/20 1:05"
+      },
+      {
+        "year": 2012,
+        "avgFlow": 600,
+        "runoff": 190,
+        "maxFlood": 3740,
+        "maxFloodDate": "8/2",
+        "maxEbb": 2840,
+        "maxEbbDate": "12/30",
+        "floodRepVel": -0.83,
+        "floodSecVel": -0.83,
+        "floodSecVelDate": "8/3 2:25",
+        "ebbRepVel": 0.73,
+        "ebbSecVel": 0.77,
+        "ebbSecVelDate": "11/28 9:20"
+      },
+      {
+        "year": 2013,
+        "avgFlow": 568,
+        "runoff": 179,
+        "maxFlood": 3930,
+        "maxFloodDate": "8/21",
+        "maxEbb": 3590,
+        "maxEbbDate": "10/9",
+        "floodRepVel": -0.96,
+        "floodSecVel": -0.9,
+        "floodSecVelDate": "8/22 2:15",
+        "ebbRepVel": 0.86,
+        "ebbSecVel": 0.89,
+        "ebbSecVelDate": "10/10 1:25"
+      },
+      {
+        "year": 2014,
+        "avgFlow": 635,
+        "runoff": 200,
+        "maxFlood": 3320,
+        "maxFloodDate": "6/16",
+        "maxEbb": 3320,
+        "maxEbbDate": "7/16",
+        "floodRepVel": -0.82,
+        "floodSecVel": -0.78,
+        "floodSecVelDate": "6/16 4:00",
+        "ebbRepVel": 0.82,
+        "ebbSecVel": 0.85,
+        "ebbSecVelDate": "7/16 13:55"
+      },
+      {
+        "year": 2015,
+        "avgFlow": 749,
+        "runoff": 236,
+        "maxFlood": 3510,
+        "maxFloodDate": "9/29",
+        "maxEbb": 3440,
+        "maxEbbDate": "4/7",
+        "floodRepVel": -0.82,
+        "floodSecVel": -0.78,
+        "floodSecVelDate": "9/29 14:15",
+        "ebbRepVel": 0.86,
+        "ebbSecVel": 0.89,
+        "ebbSecVelDate": "4/8 12:45"
+      },
+      {
+        "year": 2016,
+        "avgFlow": 726,
+        "runoff": 229,
+        "maxFlood": 3240,
+        "maxFloodDate": "9/3",
+        "maxEbb": 3210,
+        "maxEbbDate": "10/27",
+        "floodRepVel": -0.78,
+        "floodSecVel": -0.74,
+        "floodSecVelDate": "9/3 3:00",
+        "ebbRepVel": 0.79,
+        "ebbSecVel": 0.82,
+        "ebbSecVelDate": "10/28 9:00"
+      },
+      {
+        "year": 2017,
+        "avgFlow": 590,
+        "runoff": 186,
+        "maxFlood": 3140,
+        "maxFloodDate": "7/26",
+        "maxEbb": 2750,
+        "maxEbbDate": "1/7",
+        "floodRepVel": -0.83,
+        "floodSecVel": -0.78,
+        "floodSecVelDate": "7/26 3:50",
+        "ebbRepVel": 0.71,
+        "ebbSecVel": 0.73,
+        "ebbSecVelDate": "2/12 12:10"
+      },
+      {
+        "year": 2018,
+        "avgFlow": 605,
+        "runoff": 191,
+        "maxFlood": 3760,
+        "maxFloodDate": "8/13",
+        "maxEbb": 2850,
+        "maxEbbDate": "12/8",
+        "floodRepVel": -0.95,
+        "floodSecVel": -0.82,
+        "floodSecVelDate": "8/13 2:30",
+        "ebbRepVel": 0.7,
+        "ebbSecVel": 0.76,
+        "ebbSecVelDate": "12/8 11:10"
+      },
+      {
+        "year": 2019,
+        "avgFlow": 595,
+        "runoff": 187.7,
+        "maxFlood": 3250,
+        "maxFloodDate": "10/1",
+        "maxEbb": 2880,
+        "maxEbbDate": "8/11",
+        "floodRepVel": -0.83,
+        "floodSecVel": -0.72,
+        "floodSecVelDate": "10/1 16:20",
+        "ebbRepVel": 0.7,
+        "ebbSecVel": 0.76,
+        "ebbSecVelDate": "8/30 11:00"
+      },
+      {
+        "year": 2020,
+        "avgFlow": 638,
+        "runoff": 201.7,
+        "maxFlood": 3270,
+        "maxFloodDate": "9/2",
+        "maxEbb": 3010,
+        "maxEbbDate": "8/5",
+        "floodRepVel": -0.81,
+        "floodSecVel": -0.73,
+        "floodSecVelDate": "5/8 2:50",
+        "ebbRepVel": 0.7,
+        "ebbSecVel": 0.74,
+        "ebbSecVelDate": "8/6 12:30"
+      },
+      {
+        "year": 2021,
+        "avgFlow": 576,
+        "runoff": 181.9,
+        "maxFlood": 3920,
+        "maxFloodDate": "7/26",
+        "maxEbb": 3050,
+        "maxEbbDate": "7/28",
+        "floodRepVel": -0.89,
+        "floodSecVel": -0.81,
+        "floodSecVelDate": "7/25 2:30",
+        "ebbRepVel": 0.71,
+        "ebbSecVel": 0.74,
+        "ebbSecVelDate": "11/8 12:10"
+      },
+      {
+        "year": 2022,
+        "avgFlow": 580,
+        "runoff": 183,
+        "maxFlood": 4230,
+        "maxFloodDate": "9/15",
+        "maxEbb": 2840,
+        "maxEbbDate": "9/15",
+        "floodRepVel": -0.98,
+        "floodSecVel": -0.9,
+        "floodSecVelDate": "8/14 3:15",
+        "ebbRepVel": 0.72,
+        "ebbSecVel": 0.75,
+        "ebbSecVelDate": "12/7 09:00"
+      },
+      {
+        "year": 2023,
+        "avgFlow": 620,
+        "runoff": 195.4,
+        "maxFlood": 4240,
+        "maxFloodDate": "8/3",
+        "maxEbb": 2900,
+        "maxEbbDate": "6/20",
+        "floodRepVel": -1.03,
+        "floodSecVel": -0.94,
+        "floodSecVelDate": "8/3 2:45",
+        "ebbRepVel": 0.72,
+        "ebbSecVel": 0.76,
+        "ebbSecVelDate": "1/25 12:35"
+      },
+      {
+        "year": 2024,
+        "avgFlow": 635,
+        "runoff": 200.8,
+        "maxFlood": 4060,
+        "maxFloodDate": "9/16",
+        "maxEbb": 3140,
+        "maxEbbDate": "7/3",
+        "floodRepVel": -0.95,
+        "floodSecVel": -0.86,
+        "floodSecVelDate": "9/16 12:00",
+        "ebbRepVel": 0.75,
+        "ebbSecVel": 0.79,
+        "ebbSecVelDate": "7/3 5:50"
+      },
+      {
+        "year": 2025,
+        "avgFlow": 631,
+        "runoff": 199,
+        "maxFlood": 3440,
+        "maxFloodDate": "7/26",
+        "maxEbb": 2960,
+        "maxEbbDate": "7/31",
+        "floodRepVel": -0.76,
+        "floodSecVel": -0.78,
+        "floodSecVelDate": "8/11 3:20",
+        "ebbRepVel": 0.72,
+        "ebbSecVel": 0.82,
+        "ebbSecVelDate": "12/22 11:00"
+      }
+    ],
+    "evaporation": [
+      {
+        "year": 2006,
+        "annual": 904.7,
+        "maxDaily": 6.8,
+        "maxDailyTime": null,
+        "minDaily": 0.1,
+        "minDailyTime": null
+      },
+      {
+        "year": 2007,
+        "annual": 868.5,
+        "maxDaily": 6.3,
+        "maxDailyTime": null,
+        "minDaily": 0.1,
+        "minDailyTime": null
+      },
+      {
+        "year": 2008,
+        "annual": 843.1,
+        "maxDaily": 5.9,
+        "maxDailyTime": null,
+        "minDaily": 0.2,
+        "minDailyTime": null
+      },
+      {
+        "year": 2009,
+        "annual": 827.7,
+        "maxDaily": 6.7,
+        "maxDailyTime": null,
+        "minDaily": 0.2,
+        "minDailyTime": null
+      },
+      {
+        "year": 2010,
+        "annual": 828.9,
+        "maxDaily": 6.7,
+        "maxDailyTime": null,
+        "minDaily": 0.3,
+        "minDailyTime": null
+      },
+      {
+        "year": 2011,
+        "annual": 842.2,
+        "maxDaily": 6,
+        "maxDailyTime": null,
+        "minDaily": 0.1,
+        "minDailyTime": null
+      },
+      {
+        "year": 2012,
+        "annual": 849,
+        "maxDaily": 6.9,
+        "maxDailyTime": null,
+        "minDaily": 0.1,
+        "minDailyTime": null
+      },
+      {
+        "year": 2013,
+        "annual": 943.7,
+        "maxDaily": 7.7,
+        "maxDailyTime": null,
+        "minDaily": 0.1,
+        "minDailyTime": null
+      },
+      {
+        "year": 2014,
+        "annual": 794.9,
+        "maxDaily": 6.5,
+        "maxDailyTime": null,
+        "minDaily": 0.2,
+        "minDailyTime": null
+      },
+      {
+        "year": 2015,
+        "annual": 783.3,
+        "maxDaily": 7.6,
+        "maxDailyTime": null,
+        "minDaily": 0.2,
+        "minDailyTime": null
+      },
+      {
+        "year": 2016,
+        "annual": 851.7,
+        "maxDaily": 7.6,
+        "maxDailyTime": null,
+        "minDaily": 0.1,
+        "minDailyTime": null
+      },
+      {
+        "year": 2017,
+        "annual": 915.9,
+        "maxDaily": 7.3,
+        "maxDailyTime": null,
+        "minDaily": 0.1,
+        "minDailyTime": null
+      },
+      {
+        "year": 2018,
+        "annual": 846.4,
+        "maxDaily": 6.9,
+        "maxDailyTime": null,
+        "minDaily": 0.1,
+        "minDailyTime": null
+      },
+      {
+        "year": 2019,
+        "annual": 807.3,
+        "maxDaily": 6.7,
+        "maxDailyTime": null,
+        "minDaily": 0.1,
+        "minDailyTime": null
+      },
+      {
+        "year": 2020,
+        "annual": 824.6,
+        "maxDaily": 6.3,
+        "maxDailyTime": null,
+        "minDaily": 0.1,
+        "minDailyTime": null
+      },
+      {
+        "year": 2021,
+        "annual": 839.2,
+        "maxDaily": 6.6,
+        "maxDailyTime": null,
+        "minDaily": 0.1,
+        "minDailyTime": null
+      },
+      {
+        "year": 2022,
+        "annual": 869.5,
+        "maxDaily": 6.5,
+        "maxDailyTime": null,
+        "minDaily": 0.1,
+        "minDailyTime": null
+      },
+      {
+        "year": 2023,
+        "annual": 782.5,
+        "maxDaily": 5.4,
+        "maxDailyTime": "2023/8/22",
+        "minDaily": 0.2,
+        "minDailyTime": "2023/1/13"
+      },
+      {
+        "year": 2024,
+        "annual": 851.7,
+        "maxDaily": 6.3,
+        "maxDailyTime": "2024/10/2",
+        "minDaily": 0,
+        "minDailyTime": "2024/1/30"
+      },
+      {
+        "year": 2025,
+        "annual": 975.5,
+        "maxDaily": 6.9,
+        "maxDailyTime": "2025/5/10",
+        "minDaily": 0.1,
+        "minDailyTime": "2025/2/15"
+      }
+    ],
+    "waterTemperature": [
+      {
+        "year": 2007,
+        "avgTemp": 19.4,
+        "maxTemp": 34.1,
+        "maxTempDate": "8/2",
+        "minTemp": 5.7,
+        "minTempTime": "1/11"
+      },
+      {
+        "year": 2008,
+        "avgTemp": 18.4,
+        "maxTemp": 32.3,
+        "maxTempDate": "7/27",
+        "minTemp": 1.9,
+        "minTempTime": "2/4"
+      },
+      {
+        "year": 2009,
+        "avgTemp": 18.6,
+        "maxTemp": 32.3,
+        "maxTempDate": "7/22",
+        "minTemp": 3.5,
+        "minTempTime": "1/16"
+      },
+      {
+        "year": 2010,
+        "avgTemp": 18.2,
+        "maxTemp": 33.3,
+        "maxTempDate": "8/18",
+        "minTemp": 3.9,
+        "minTempTime": "1/15"
+      },
+      {
+        "year": 2011,
+        "avgTemp": 18.1,
+        "maxTemp": 31.9,
+        "maxTempDate": "7/30",
+        "minTemp": 2.6,
+        "minTempTime": "1/20"
+      },
+      {
+        "year": 2012,
+        "avgTemp": 18.5,
+        "maxTemp": 32.1,
+        "maxTempDate": "7/31",
+        "minTemp": 5.4,
+        "minTempTime": "1/27"
+      },
+      {
+        "year": 2013,
+        "avgTemp": 18.8,
+        "maxTemp": 34.4,
+        "maxTempDate": "8/1",
+        "minTemp": 4,
+        "minTempTime": "1/9"
+      },
+      {
+        "year": 2014,
+        "avgTemp": 18.3,
+        "maxTemp": 30.9,
+        "maxTempDate": "7/24",
+        "minTemp": 4.6,
+        "minTempTime": "1/2"
+      },
+      {
+        "year": 2015,
+        "avgTemp": 18.5,
+        "maxTemp": 32.9,
+        "maxTempDate": "8/6",
+        "minTemp": 6.2,
+        "minTempTime": "2/4"
+      },
+      {
+        "year": 2016,
+        "avgTemp": 18.9,
+        "maxTemp": 33.4,
+        "maxTempDate": "7/30",
+        "minTemp": 2.4,
+        "minTempTime": "1/26"
+      },
+      {
+        "year": 2017,
+        "avgTemp": 19.2,
+        "maxTemp": 34,
+        "maxTempDate": "7/28",
+        "minTemp": 6.4,
+        "minTempTime": "1/26"
+      },
+      {
+        "year": 2018,
+        "avgTemp": 19.2,
+        "maxTemp": 32.4,
+        "maxTempDate": "7/31",
+        "minTemp": 3.4,
+        "minTempTime": "2/1"
+      },
+      {
+        "year": 2019,
+        "avgTemp": 19,
+        "maxTemp": 32.8,
+        "maxTempDate": "7/28",
+        "minTemp": 6,
+        "minTempTime": "1/2"
+      },
+      {
+        "year": 2020,
+        "avgTemp": 19.4,
+        "maxTemp": 32.4,
+        "maxTempDate": "8/17",
+        "minTemp": 7,
+        "minTempTime": "1/20"
+      },
+      {
+        "year": 2021,
+        "avgTemp": 19.5,
+        "maxTemp": 31.4,
+        "maxTempDate": "7/17",
+        "minTemp": 2.6,
+        "minTempTime": "1/12"
+      },
+      {
+        "year": 2022,
+        "avgTemp": 19.6,
+        "maxTemp": 33.8,
+        "maxTempDate": "7/15",
+        "minTemp": 5.4,
+        "minTempTime": "12/26"
+      },
+      {
+        "year": 2023,
+        "avgTemp": 19.7,
+        "maxTemp": 32.7,
+        "maxTempDate": "8/14",
+        "minTemp": 3.8,
+        "minTempTime": "12/26"
+      },
+      {
+        "year": 2024,
+        "avgTemp": 19.8,
+        "maxTemp": 34.7,
+        "maxTempDate": "8/11",
+        "minTemp": 4.4,
+        "minTempTime": "1/26"
+      },
+      {
+        "year": 2025,
+        "avgTemp": 20.5,
+        "maxTemp": 33.1,
+        "maxTempDate": "8/25",
+        "minTemp": 6,
+        "minTempTime": "2/10"
+      }
+    ]
+  },
+  "crossSection": {
+    "sectionName": "基本水尺断面兼ADCP（横向）测流断面",
+    "surveyDate": "2026-05-16",
+    "waterLevelAtSurvey": 3.11,
+    "points": [
+      {
+        "distance": -7.7,
+        "elevation": 4.35
+      },
+      {
+        "distance": 78.0,
+        "elevation": -9.19
+      },
+      {
+        "distance": 176.0,
+        "elevation": -9.07
+      },
+      {
+        "distance": 274.0,
+        "elevation": -9.65
+      },
+      {
+        "distance": 372.0,
+        "elevation": 0.99
+      },
+      {
+        "distance": -2.7,
+        "elevation": 4.27
+      },
+      {
+        "distance": 80.0,
+        "elevation": -9.28
+      },
+      {
+        "distance": 178.0,
+        "elevation": -8.92
+      },
+      {
+        "distance": 276.0,
+        "elevation": -9.68
+      },
+      {
+        "distance": 374.0,
+        "elevation": 1.2
+      },
+      {
+        "distance": -2.7,
+        "elevation": 6.04
+      },
+      {
+        "distance": 82.0,
+        "elevation": -9.27
+      },
+      {
+        "distance": 180.0,
+        "elevation": -9.08
+      },
+      {
+        "distance": 278.0,
+        "elevation": -9.78
+      },
+      {
+        "distance": 376.0,
+        "elevation": 1.27
+      },
+      {
+        "distance": -2.3,
+        "elevation": 6.04
+      },
+      {
+        "distance": 84.0,
+        "elevation": -9.34
+      },
+      {
+        "distance": 182.0,
+        "elevation": -9.43
+      },
+      {
+        "distance": 280.0,
+        "elevation": -9.87
+      },
+      {
+        "distance": 378.0,
+        "elevation": 1.35
+      },
+      {
+        "distance": -2.3,
+        "elevation": 4.69
+      },
+      {
+        "distance": 86.0,
+        "elevation": -9.46
+      },
+      {
+        "distance": 184.0,
+        "elevation": -9.73
+      },
+      {
+        "distance": 282.0,
+        "elevation": -9.91
+      },
+      {
+        "distance": 380.0,
+        "elevation": 1.15
+      },
+      {
+        "distance": -0.3,
+        "elevation": 4.21
+      },
+      {
+        "distance": 88.0,
+        "elevation": -9.47
+      },
+      {
+        "distance": 186.0,
+        "elevation": -9.98
+      },
+      {
+        "distance": 284.0,
+        "elevation": -9.91
+      },
+      {
+        "distance": 382.0,
+        "elevation": 1.65
+      },
+      {
+        "distance": 0.0,
+        "elevation": 4.22
+      },
+      {
+        "distance": 90.0,
+        "elevation": -9.44
+      },
+      {
+        "distance": 188.0,
+        "elevation": -10.21
+      },
+      {
+        "distance": 286.0,
+        "elevation": -9.86
+      },
+      {
+        "distance": 384.0,
+        "elevation": 1.85
+      },
+      {
+        "distance": 0.0,
+        "elevation": 2.82
+      },
+      {
+        "distance": 92.0,
+        "elevation": -9.56
+      },
+      {
+        "distance": 190.0,
+        "elevation": -10.27
+      },
+      {
+        "distance": 288.0,
+        "elevation": -9.82
+      },
+      {
+        "distance": 386.0,
+        "elevation": 2.22
+      },
+      {
+        "distance": 1.0,
+        "elevation": 2.16
+      },
+      {
+        "distance": 94.0,
+        "elevation": -9.65
+      },
+      {
+        "distance": 192.0,
+        "elevation": -10.24
+      },
+      {
+        "distance": 290.0,
+        "elevation": -9.86
+      },
+      {
+        "distance": 387.0,
+        "elevation": 2.29
+      },
+      {
+        "distance": 2.0,
+        "elevation": 2.03
+      },
+      {
+        "distance": 96.0,
+        "elevation": -9.73
+      },
+      {
+        "distance": 194.0,
+        "elevation": -10.18
+      },
+      {
+        "distance": 292.0,
+        "elevation": -9.88
+      },
+      {
+        "distance": 388.3,
+        "elevation": 2.88
+      },
+      {
+        "distance": 3.0,
+        "elevation": 1.97
+      },
+      {
+        "distance": 98.0,
+        "elevation": -9.74
+      },
+      {
+        "distance": 196.0,
+        "elevation": -10.12
+      },
+      {
+        "distance": 294.0,
+        "elevation": -9.89
+      },
+      {
+        "distance": 388.3,
+        "elevation": 3.38
+      },
+      {
+        "distance": 4.0,
+        "elevation": 1.89
+      },
+      {
+        "distance": 100.0,
+        "elevation": -9.84
+      },
+      {
+        "distance": 198.0,
+        "elevation": -10.09
+      },
+      {
+        "distance": 296.0,
+        "elevation": -9.83
+      },
+      {
+        "distance": 389.6,
+        "elevation": 3.44
+      },
+      {
+        "distance": 5.0,
+        "elevation": 2.02
+      },
+      {
+        "distance": 102.0,
+        "elevation": -9.8
+      },
+      {
+        "distance": 200.0,
+        "elevation": -9.88
+      },
+      {
+        "distance": 298.0,
+        "elevation": -9.83
+      },
+      {
+        "distance": 389.6,
+        "elevation": 6.12
+      },
+      {
+        "distance": 6.0,
+        "elevation": 2.01
+      },
+      {
+        "distance": 104.0,
+        "elevation": -9.92
+      },
+      {
+        "distance": 202.0,
+        "elevation": -9.81
+      },
+      {
+        "distance": 300.0,
+        "elevation": -9.85
+      },
+      {
+        "distance": 392.6,
+        "elevation": 6.05
+      },
+      {
+        "distance": 8.0,
+        "elevation": 1.91
+      },
+      {
+        "distance": 106.0,
+        "elevation": -9.91
+      },
+      {
+        "distance": 204.0,
+        "elevation": -9.8
+      },
+      {
+        "distance": 302.0,
+        "elevation": -9.69
+      },
+      {
+        "distance": 402.6,
+        "elevation": 4.96
+      },
+      {
+        "distance": 10.0,
+        "elevation": 1.84
+      },
+      {
+        "distance": 108.0,
+        "elevation": -9.99
+      },
+      {
+        "distance": 206.0,
+        "elevation": -9.9
+      },
+      {
+        "distance": 304.0,
+        "elevation": -9.52
+      },
+      {
+        "distance": 12.0,
+        "elevation": 1.74
+      },
+      {
+        "distance": 110.0,
+        "elevation": -10.05
+      },
+      {
+        "distance": 208.0,
+        "elevation": -9.98
+      },
+      {
+        "distance": 306.0,
+        "elevation": -9.52
+      },
+      {
+        "distance": 14.0,
+        "elevation": 1.64
+      },
+      {
+        "distance": 112.0,
+        "elevation": -10.04
+      },
+      {
+        "distance": 210.0,
+        "elevation": -10.2
+      },
+      {
+        "distance": 308.0,
+        "elevation": -9.39
+      },
+      {
+        "distance": 16.0,
+        "elevation": 1.63
+      },
+      {
+        "distance": 114.0,
+        "elevation": -10.02
+      },
+      {
+        "distance": 212.0,
+        "elevation": -10.21
+      },
+      {
+        "distance": 310.0,
+        "elevation": -9.22
+      },
+      {
+        "distance": 18.0,
+        "elevation": 1.32
+      },
+      {
+        "distance": 116.0,
+        "elevation": -9.98
+      },
+      {
+        "distance": 214.0,
+        "elevation": -10.31
+      },
+      {
+        "distance": 312.0,
+        "elevation": -9.03
+      },
+      {
+        "distance": 20.0,
+        "elevation": 0.47
+      },
+      {
+        "distance": 118.0,
+        "elevation": -9.97
+      },
+      {
+        "distance": 216.0,
+        "elevation": -10.43
+      },
+      {
+        "distance": 314.0,
+        "elevation": -8.83
+      },
+      {
+        "distance": 22.0,
+        "elevation": -0.57
+      },
+      {
+        "distance": 120.0,
+        "elevation": -9.97
+      },
+      {
+        "distance": 218.0,
+        "elevation": -10.52
+      },
+      {
+        "distance": 316.0,
+        "elevation": -8.7
+      },
+      {
+        "distance": 24.0,
+        "elevation": -1.38
+      },
+      {
+        "distance": 122.0,
+        "elevation": -10.0
+      },
+      {
+        "distance": 220.0,
+        "elevation": -10.53
+      },
+      {
+        "distance": 318.0,
+        "elevation": -8.58
+      },
+      {
+        "distance": 26.0,
+        "elevation": -2.33
+      },
+      {
+        "distance": 124.0,
+        "elevation": -9.91
+      },
+      {
+        "distance": 222.0,
+        "elevation": -10.39
+      },
+      {
+        "distance": 320.0,
+        "elevation": -8.39
+      },
+      {
+        "distance": 28.0,
+        "elevation": -3.22
+      },
+      {
+        "distance": 126.0,
+        "elevation": -9.88
+      },
+      {
+        "distance": 224.0,
+        "elevation": -10.44
+      },
+      {
+        "distance": 322.0,
+        "elevation": -8.38
+      },
+      {
+        "distance": 30.0,
+        "elevation": -3.77
+      },
+      {
+        "distance": 128.0,
+        "elevation": -9.89
+      },
+      {
+        "distance": 226.0,
+        "elevation": -10.66
+      },
+      {
+        "distance": 324.0,
+        "elevation": -8.27
+      },
+      {
+        "distance": 32.0,
+        "elevation": -4.3
+      },
+      {
+        "distance": 130.0,
+        "elevation": -9.86
+      },
+      {
+        "distance": 228.0,
+        "elevation": -10.83
+      },
+      {
+        "distance": 326.0,
+        "elevation": -8.21
+      },
+      {
+        "distance": 34.0,
+        "elevation": -4.75
+      },
+      {
+        "distance": 132.0,
+        "elevation": -9.87
+      },
+      {
+        "distance": 230.0,
+        "elevation": -10.92
+      },
+      {
+        "distance": 328.0,
+        "elevation": -8.31
+      },
+      {
+        "distance": 36.0,
+        "elevation": -5.28
+      },
+      {
+        "distance": 134.0,
+        "elevation": -9.85
+      },
+      {
+        "distance": 232.0,
+        "elevation": -10.96
+      },
+      {
+        "distance": 330.0,
+        "elevation": -8.44
+      },
+      {
+        "distance": 38.0,
+        "elevation": -5.77
+      },
+      {
+        "distance": 136.0,
+        "elevation": -9.7
+      },
+      {
+        "distance": 234.0,
+        "elevation": -10.77
+      },
+      {
+        "distance": 332.0,
+        "elevation": -8.48
+      },
+      {
+        "distance": 40.0,
+        "elevation": -6.08
+      },
+      {
+        "distance": 138.0,
+        "elevation": -9.57
+      },
+      {
+        "distance": 236.0,
+        "elevation": -10.02
+      },
+      {
+        "distance": 334.0,
+        "elevation": -8.4
+      },
+      {
+        "distance": 42.0,
+        "elevation": -6.38
+      },
+      {
+        "distance": 140.0,
+        "elevation": -9.46
+      },
+      {
+        "distance": 238.0,
+        "elevation": -9.25
+      },
+      {
+        "distance": 336.0,
+        "elevation": -8.28
+      },
+      {
+        "distance": 44.0,
+        "elevation": -6.65
+      },
+      {
+        "distance": 142.0,
+        "elevation": -9.39
+      },
+      {
+        "distance": 240.0,
+        "elevation": -9.27
+      },
+      {
+        "distance": 338.0,
+        "elevation": -8.13
+      },
+      {
+        "distance": 46.0,
+        "elevation": -6.72
+      },
+      {
+        "distance": 144.0,
+        "elevation": -9.39
+      },
+      {
+        "distance": 242.0,
+        "elevation": -9.38
+      },
+      {
+        "distance": 340.0,
+        "elevation": -8.14
+      },
+      {
+        "distance": 48.0,
+        "elevation": -6.9
+      },
+      {
+        "distance": 146.0,
+        "elevation": -9.37
+      },
+      {
+        "distance": 244.0,
+        "elevation": -9.52
+      },
+      {
+        "distance": 342.0,
+        "elevation": -7.87
+      },
+      {
+        "distance": 50.0,
+        "elevation": -7.02
+      },
+      {
+        "distance": 148.0,
+        "elevation": -9.23
+      },
+      {
+        "distance": 246.0,
+        "elevation": -9.57
+      },
+      {
+        "distance": 344.0,
+        "elevation": -7.67
+      },
+      {
+        "distance": 52.0,
+        "elevation": -7.22
+      },
+      {
+        "distance": 150.0,
+        "elevation": -9.23
+      },
+      {
+        "distance": 248.0,
+        "elevation": -9.58
+      },
+      {
+        "distance": 346.0,
+        "elevation": -7.4
+      },
+      {
+        "distance": 54.0,
+        "elevation": -7.25
+      },
+      {
+        "distance": 152.0,
+        "elevation": -9.29
+      },
+      {
+        "distance": 250.0,
+        "elevation": -9.58
+      },
+      {
+        "distance": 348.0,
+        "elevation": -7.14
+      },
+      {
+        "distance": 56.0,
+        "elevation": -7.39
+      },
+      {
+        "distance": 154.0,
+        "elevation": -9.22
+      },
+      {
+        "distance": 252.0,
+        "elevation": -9.54
+      },
+      {
+        "distance": 350.0,
+        "elevation": -6.62
+      },
+      {
+        "distance": 58.0,
+        "elevation": -7.57
+      },
+      {
+        "distance": 156.0,
+        "elevation": -9.29
+      },
+      {
+        "distance": 254.0,
+        "elevation": -9.48
+      },
+      {
+        "distance": 352.0,
+        "elevation": -6.15
+      },
+      {
+        "distance": 60.0,
+        "elevation": -7.72
+      },
+      {
+        "distance": 158.0,
+        "elevation": -9.33
+      },
+      {
+        "distance": 256.0,
+        "elevation": -9.38
+      },
+      {
+        "distance": 354.0,
+        "elevation": -5.27
+      },
+      {
+        "distance": 62.0,
+        "elevation": -7.94
+      },
+      {
+        "distance": 160.0,
+        "elevation": -9.38
+      },
+      {
+        "distance": 258.0,
+        "elevation": -9.48
+      },
+      {
+        "distance": 356.0,
+        "elevation": -3.83
+      },
+      {
+        "distance": 64.0,
+        "elevation": -8.08
+      },
+      {
+        "distance": 162.0,
+        "elevation": -9.32
+      },
+      {
+        "distance": 260.0,
+        "elevation": -9.62
+      },
+      {
+        "distance": 358.0,
+        "elevation": -3.05
+      },
+      {
+        "distance": 66.0,
+        "elevation": -8.2
+      },
+      {
+        "distance": 164.0,
+        "elevation": -9.35
+      },
+      {
+        "distance": 262.0,
+        "elevation": -9.65
+      },
+      {
+        "distance": 362.0,
+        "elevation": -1.68
+      },
+      {
+        "distance": 68.0,
+        "elevation": -8.38
+      },
+      {
+        "distance": 166.0,
+        "elevation": -9.41
+      },
+      {
+        "distance": 266.0,
+        "elevation": -9.65
+      },
+      {
+        "distance": 364.0,
+        "elevation": -0.97
+      },
+      {
+        "distance": 70.0,
+        "elevation": -8.69
+      },
+      {
+        "distance": 170.0,
+        "elevation": -9.43
+      },
+      {
+        "distance": 268.0,
+        "elevation": -9.7
+      },
+      {
+        "distance": 366.0,
+        "elevation": -0.25
+      },
+      {
+        "distance": 74.0,
+        "elevation": -9.12
+      },
+      {
+        "distance": 172.0,
+        "elevation": -9.35
+      },
+      {
+        "distance": 270.0,
+        "elevation": -9.7
+      },
+      {
+        "distance": 368.0,
+        "elevation": 0.38
+      },
+      {
+        "distance": 76.0,
+        "elevation": -9.15
+      },
+      {
+        "distance": 174.0,
+        "elevation": -9.22
+      },
+      {
+        "distance": 272.0,
+        "elevation": -9.68
+      },
+      {
+        "distance": 370.0,
+        "elevation": 0.69
+      }
+    ]
+  }
+}

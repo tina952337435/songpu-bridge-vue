@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <!-- 背景 -->
+  <rect width="800" height="450" fill="#f0f9ff"/>
+  
+  <!-- 地面 -->
+  <rect y="350" width="800" height="100" fill="#8FBC8F"/>
+  
+  <!-- 河流 -->
+  <rect y="380" width="800" height="70" fill="#4A90E2"/>
+  
+  <!-- 水文站建筑 -->
+  <rect x="300" y="200" width="200" height="150" fill="#E6E6FA" stroke="#4682B4" stroke-width="2"/>
+  
+  <!-- 屋顶 -->
+  <polygon points="280,200 400,150 520,200" fill="#4682B4"/>
+  
+  <!-- 门 -->
+  <rect x="380" y="280" width="40" height="70" fill="#8B4513"/>
+  <circle cx="410" cy="315" r="3" fill="#FFD700"/>
+  
+  <!-- 窗户 -->
+  <rect x="320" y="230" width="40" height="40" fill="#87CEEB" stroke="#4682B4" stroke-width="2"/>
+  <line x1="340" y1="230" x2="340" y2="270" stroke="#4682B4" stroke-width="2"/>
+  <line x1="320" y1="250" x2="360" y2="250" stroke="#4682B4" stroke-width="2"/>
+  
+  <rect x="440" y="230" width="40" height="40" fill="#87CEEB" stroke="#4682B4" stroke-width="2"/>
+  <line x1="460" y1="230" x2="460" y2="270" stroke="#4682B4" stroke-width="2"/>
+  <line x1="440" y1="250" x2="480" y2="250" stroke="#4682B4" stroke-width="2"/>
+  
+  <!-- 观测塔 -->
+  <rect x="520" y="120" width="30" height="230" fill="#D3D3D3" stroke="#696969" stroke-width="2"/>
+  <rect x="515" y="110" width="40" height="20" fill="#4682B4"/>
+  
+  <!-- 天线 -->
+  <line x1="535" y1="110" x2="535" y2="50" stroke="#696969" stroke-width="3"/>
+  <circle cx="535" cy="50" r="5" fill="#FF0000"/>
+  
+  <!-- 树木 -->
+  <circle cx="150" cy="320" r="40" fill="#228B22"/>
+  <rect x="145" y="320" width="10" height="40" fill="#8B4513"/>
+  
+  <circle cx="650" cy="310" r="35" fill="#32CD32"/>
+  <rect x="645" y="310" width="10" height="40" fill="#8B4513"/>
+  
+  <!-- 桥梁远景 -->
+  <path d="M0 280 Q200 200 400 280 T800 280" stroke="#708090" stroke-width="15" fill="none"/>
+  <line x1="200" y1="200" x2="200" y2="280" stroke="#C0C0C0" stroke-width="2"/>
+  <line x1="400" y1="240" x2="400" y2="280" stroke="#C0C0C0" stroke-width="2"/>
+  <line x1="600" y1="200" x2="600" y2="280" stroke="#C0C0C0" stroke-width="2"/>
+  
+  <!-- 文字 -->
+  <text x="400" y="420" font-family="Microsoft YaHei, sans-serif" font-size="20" text-anchor="middle" fill="#2F4F4F">松浦大桥水文站</text>
+</svg>

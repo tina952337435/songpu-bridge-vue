@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <!-- 大屏按 1920 设计宽度锁定布局视口：安卓电视/平板 WebView 的 device-width
+         常常远小于 1920（密度高），会让我们 100vw/120 的 rem 基准变小、
+         Tailwind 的 px 断点全塌成单列。固定 1920 后由系统等比缩放铺满屏幕，
+         桌面浏览器忽略这个 meta，不受影响。 -->
+    <meta name="viewport" content="width=1920, user-scalable=no">
+    <title>松浦大桥水文测站数字系统</title>
+</head>
+<body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>

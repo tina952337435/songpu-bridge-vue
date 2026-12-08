@@ -1,0 +1,15 @@
+{
+  "port": 3001,
+  "platformBase": "http://220.196.89.130:36521",
+  "token": {
+    "url": "http://220.196.89.130:36521/SWZZ_DATA_employee/GetToken",
+    "userField": "USERNAME",
+    "passField": "PWD",
+    "username": "swzz_spdq",
+    "password": "Swzz_spdq@20261120"
+  },
+  "waterPid": "2026031114184492913-2",
+  "flowPid": "2026031114184492913-4,2019011015353464106",
+  "rainPid": "201901101419326076-1-1",
+  "stationCode": "63401120"
+}
